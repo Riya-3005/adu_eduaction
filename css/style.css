@@ -1,0 +1,51 @@
+.in{
+    background-image: url("images//background.jpg");
+    background-size: cover;
+}
+.in form{
+    margin-top: 100px;
+    background-color: white;
+    width: 500px;
+    height: 430px;
+    text-shadow: initial;
+    border-radius: 10px;
+}
+.in form img{
+    margin-top: 25px;
+    width: 400px;
+    background: none;
+}
+.in form input{
+    width: 380px;
+    border-radius: 5px;
+    padding: 15px;
+    border-color: chartreuse;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+}
+.in form input[type=submit]{
+    background-color: chartreuse;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 400;
+    color: white;
+    width: 415px;
+}
+.in a{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    text-decoration: none;
+    color: black;
+    margin-left: 280px;
+}
+.i{
+	height: 100vh;
+	width: 100%;
+    display: flex;
+	justify-content: center;
+	align-items: center;
+    background-image: url("images//background.jpg");
+    background-size: cover;
+}
+.i img{
+    width: 300px;
+}
